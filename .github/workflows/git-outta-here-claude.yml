@@ -4,7 +4,6 @@ on:
     types: [opened, edited, reopened, synchronize, ready_for_review]
   merge_group:
   push:
-    branches: [main]
 
 permissions:
   contents: read
